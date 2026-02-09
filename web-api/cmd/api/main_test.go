@@ -18,25 +18,25 @@ func TestHandlers(t *testing.T) {
 			name:           "Home Handler",
 			handler:        home,
 			expectedStatus: http.StatusOK,
-			expectedBody:   "Welcome to the Shapes API",
+			expectedBody:   "Welcome to the Shapes API\n",
 		},
 		{
 			name:           "Health Handler",
 			handler:        health,
 			expectedStatus: http.StatusOK,
-			expectedBody:   "Server is running",
+			expectedBody:   "Server is running\n",
 		},
 		{
 			name:           "About Handler",
 			handler:        about,
 			expectedStatus: http.StatusOK,
-			expectedBody:   "Antonio",
+			expectedBody:   "Antonio\n",
 		},
 		{
 			name:           "Quote Handler", 
 			handler:        getQuote,
 			expectedStatus: http.StatusOK,
-			expectedBody:   "There are no accidents. – Master Oogway",
+			expectedBody:   "There are no accidents. – Master Oogway\n",
 		},
 		{
 			name:           "Time Handler",
@@ -63,7 +63,7 @@ func TestHandlers(t *testing.T) {
 			}
 
 			// Assert Response Body
-			if tt.isDynamic {
+			if tt.isDynamic == true{
 				// /time only checks for a response
 				if len(rr.Body.String()) == 0 {
 					t.Errorf("%s: expected a time string, but got an empty body", tt.name)
