@@ -11,16 +11,16 @@ const epsilon = 1e-9
 // Test Area
 func TestRectangleArea(t *testing.T) {
 	r := Rectangle{Width: 10, Height: 5}
-	expected := r.Area()
-	result := 50.0
+	result := r.Area()
+	expected := 50.0
 	if math.Abs(result-expected) > epsilon {
 		t.Errorf("Expected %v, result %v", result, expected)
 	}
 }
 func TestRectanglePerimeter(t *testing.T) {
 	r := Rectangle{Width: 10, Height: 5}
-	expected := r.Perimeter()
-	result := 30.0
+	result := r.Perimeter()
+	expected := 30.0
 	if math.Abs(expected-result) > epsilon {
 		t.Errorf("Expected %v, result %v", result, expected)
 	}
@@ -28,16 +28,16 @@ func TestRectanglePerimeter(t *testing.T) {
 
 func TestCircleArea(t *testing.T) {
 	c := Circle{Radius: 7}
-	expected := c.Area()
-	result := math.Pi * 7 * 7
+	result := c.Area()
+	expected := math.Pi * 7 * 7
 	if math.Abs(expected-result) > epsilon {
 		t.Errorf("Expected %v, result %v", result, expected)
 	}
 }
 func TestCirclePerimeter(t *testing.T) {
 	c := Circle{Radius: 7}
-	expected := c.Perimeter()
-	result := 2 * math.Pi * 7
+	result := c.Perimeter()
+	expected := 2 * math.Pi * 7
 	if math.Abs(expected-result) > epsilon {
 		t.Errorf("Expected %v, result %v", result, expected)
 	}
@@ -45,16 +45,16 @@ func TestCirclePerimeter(t *testing.T) {
 
 func TestTriangleArea(t *testing.T) {
 	tr := Triangle{Base: 10, Height: 8}
-	expected := tr.Area()
-	result := 40.0
+	result := tr.Area()
+	expected := 40.0
 	if math.Abs(expected-result) > epsilon {
 		t.Errorf("Expected %v, result %v", result, expected)
 	}
 }
 func TestTrianglePerimeter(t *testing.T) {
 	tr := Triangle{Base: 10, Height: 8}
-	expected := tr.Perimeter()
-	result := 30.0
+	result := tr.Perimeter()
+	expected := 30.0
 	if math.Abs(expected-result) > epsilon {
 		t.Errorf("Expected %v, result %v", result, expected)
 	}
